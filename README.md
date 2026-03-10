@@ -1,3 +1,5 @@
+> This is my reimplementation of the [project](https://github.com/meysamhadeli/shop-golang-microservices) by [Meysam Hadeli](https://github.com/meysamhadeli). This recreation is for educational purpose only.
+
 [![CI](https://github.com/meysamhadeli/shop-golang-microservices/actions/workflows/ci.yml/badge.svg?branch=main&style=flat-square)](https://github.com/meysamhadeli/shop-golang-microservices/actions/workflows/ci.yml)
 ![Go Version](https://img.shields.io/badge/go%20version-%3E=1.21-61CFDD.svg?style=flat-square)
 # 📍 Shop Golang Microservices
